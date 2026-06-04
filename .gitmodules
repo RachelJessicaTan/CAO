@@ -1,0 +1,3 @@
+[submodule "CAO-Frontend"]
+	path = CAO-Frontend
+	url = https://github.com/RachelJessicaTan/CAO-Frontend
