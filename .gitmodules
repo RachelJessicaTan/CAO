@@ -1,3 +1,6 @@
 [submodule "CAO-Frontend"]
 	path = CAO-Frontend
 	url = https://github.com/RachelJessicaTan/CAO-Frontend
+[submodule "CAO-backend"]
+	path = CAO-backend
+	url = https://github.com/kitaevandi/CAO-backend
